@@ -1,0 +1,431 @@
+{
+  "chain": 61999,
+  "sha256": "32fc8c5f31de678ab1fd763572e633bd00eece3b30cb88e9b0894fb4a39afaf1",
+  "accounts": [
+    "0x09Ef0f719036aFb17fBD2aeD4365b81CD4C379A4",
+    "0x0c6A51bfC80D619edfFEF6d30428019d5D48F7a9",
+    "0x6C7195ADEFcAab7725d5a90F4Af748F5Ae8A3bFf",
+    "0x99390654337C7675bd6c4Ab008BCa43895C7565b"
+  ],
+  "transactions": {
+    "deploy": {
+      "hash": "0x5d7da6ea5b9b386d65cf02d282e184edbfb68f0c75cbe389867eabb170693f72",
+      "state": "FINALIZED",
+      "execution": "SUCCESS",
+      "from": "0x09Ef0f719036aFb17fBD2aeD4365b81CD4C379A4",
+      "consensus": "MAJORITY_AGREE",
+      "votes": {
+        "0x19a02f95418A6c76091CDA37C4fc542CA82805c9": "agree",
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle"
+      },
+      "method": "deploy",
+      "args": [],
+      "observations": []
+    },
+    "start": {
+      "hash": "0x5ed6d3d785126e75c9ede80b4954716dce1e16efa82f6266376ab0f588c20e5b",
+      "state": "FINALIZED",
+      "execution": "SUCCESS",
+      "from": "0x09Ef0f719036aFb17fBD2aeD4365b81CD4C379A4",
+      "consensus": "MAJORITY_AGREE",
+      "votes": {
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "idle",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+      },
+      "method": "start",
+      "args": [
+        "0x0c6A51bfC80D619edfFEF6d30428019d5D48F7a9",
+        2
+      ],
+      "observations": []
+    },
+    "first": {
+      "hash": "0x96a0fd3f9a44a9c230fed4b3032b0092af696bae8133110bd1431efddcd313c3",
+      "state": "FINALIZED",
+      "execution": "SUCCESS",
+      "from": "0x09Ef0f719036aFb17fBD2aeD4365b81CD4C379A4",
+      "consensus": "MAJORITY_AGREE",
+      "votes": {
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+      },
+      "method": "report",
+      "args": [
+        1,
+        1,
+        1,
+        "Inside the house, red stones are 21 cm and 44 cm from the button. Blue is 86 cm away."
+      ],
+      "observations": [
+        "[[21, 44], [86]]"
+      ]
+    },
+    "duplicate": {
+      "hash": "0x6cb1716be5a9c64b84d6718e87f3a5337fd561de92ed0afe8394719cada01b36",
+      "state": "FINALIZED",
+      "execution": "ERROR",
+      "from": "0x09Ef0f719036aFb17fBD2aeD4365b81CD4C379A4",
+      "consensus": "MAJORITY_AGREE",
+      "votes": {
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "agree"
+      },
+      "error": "Stale or duplicate report",
+      "method": "report",
+      "args": [
+        1,
+        1,
+        1,
+        "Inside the house, red stones are 21 cm and 44 cm from the button. Blue is 86 cm away."
+      ],
+      "observations": []
+    },
+    "confirm": {
+      "hash": "0x8a28dddd4bc1f39fffb48f5923e00553df93974b02925fb43bd63d7b083e545b",
+      "state": "FINALIZED",
+      "execution": "SUCCESS",
+      "from": "0x0c6A51bfC80D619edfFEF6d30428019d5D48F7a9",
+      "consensus": "MAJORITY_AGREE",
+      "votes": {
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "idle",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle"
+      },
+      "method": "report",
+      "args": [
+        1,
+        1,
+        1,
+        "Blue has one stone at 86 cm. Red has two, 44 cm and 21 cm. All are in the house."
+      ],
+      "observations": [
+        "[[21, 44], [86]]"
+      ]
+    },
+    "second": {
+      "hash": "0x8cb2eb8ab9961b6aeccf9d5bac114752e762450c190902ff5ddaeb1ff006394b",
+      "state": "FINALIZED",
+      "execution": "SUCCESS",
+      "from": "0x0c6A51bfC80D619edfFEF6d30428019d5D48F7a9",
+      "consensus": "MAJORITY_AGREE",
+      "votes": {
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "idle"
+      },
+      "method": "report",
+      "args": [
+        1,
+        2,
+        1,
+        "One red stone at 81 cm and one blue stone at 17 cm from the button, both in the house."
+      ],
+      "observations": [
+        "[[81], [17]]"
+      ]
+    },
+    "conflict": {
+      "hash": "0xd67f4659b9ba3d0bd63f182e4795220ead90539386c0e1b58ac50f908cacfb6f",
+      "state": "FINALIZED",
+      "execution": "SUCCESS",
+      "from": "0x09Ef0f719036aFb17fBD2aeD4365b81CD4C379A4",
+      "consensus": "MAJORITY_AGREE",
+      "votes": {
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+        "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "agree"
+      },
+      "method": "report",
+      "args": [
+        1,
+        2,
+        1,
+        "Inside the house, red stones are 21 cm and 44 cm from the button. Blue is 86 cm away."
+      ],
+      "observations": [
+        "[[21, 44], [86]]"
+      ]
+    },
+    "resetBlue": {
+      "hash": "0xe5ac3b9e4a3f5c613c476de7fc3178f8c2a8b33ebdf576fa8fd5c36fef545eff",
+      "state": "FINALIZED",
+      "execution": "SUCCESS",
+      "from": "0x0c6A51bfC80D619edfFEF6d30428019d5D48F7a9",
+      "consensus": "MAJORITY_AGREE",
+      "votes": {
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "agree",
+        "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+        "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "idle",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree",
+        "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+      },
+      "method": "reopen",
+      "args": [
+        1,
+        2,
+        1
+      ],
+      "observations": []
+    },
+    "repeatReset": {
+      "hash": "0x2d1003b9f3c013334a88be1f08bdac03c2be153754a5a29e6b3f13dcff1d7131",
+      "state": "FINALIZED",
+      "execution": "ERROR",
+      "from": "0x0c6A51bfC80D619edfFEF6d30428019d5D48F7a9",
+      "consensus": "MAJORITY_AGREE",
+      "votes": {
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "agree",
+        "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "idle"
+      },
+      "error": "Stale or duplicate reset",
+      "method": "reopen",
+      "args": [
+        1,
+        2,
+        1
+      ],
+      "observations": []
+    },
+    "resetRed": {
+      "hash": "0xbf10a5cd25d3b7f0107e3a907cf10e2ffbf0a651a7b7538a19f7142383ed4997",
+      "state": "FINALIZED",
+      "execution": "SUCCESS",
+      "from": "0x09Ef0f719036aFb17fBD2aeD4365b81CD4C379A4",
+      "consensus": "MAJORITY_AGREE",
+      "votes": {
+        "0x1B490819e040562a5fb40CD64B1c70D4419c38d1": "idle",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree",
+        "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "agree",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle"
+      },
+      "method": "reopen",
+      "args": [
+        1,
+        2,
+        1
+      ],
+      "observations": []
+    },
+    "recount": {
+      "hash": "0x7f8e0334f456cd61d650729338439962c294469c180c1d8aa4563f26dcdc929c",
+      "state": "FINALIZED",
+      "execution": "SUCCESS",
+      "from": "0x09Ef0f719036aFb17fBD2aeD4365b81CD4C379A4",
+      "consensus": "MAJORITY_AGREE",
+      "votes": {
+        "0x21e4F7ba6Ec0fbf70C019fbc0F9A797c3ed1F969": "idle",
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x813890bC5bEDEB4F5437570962379F04738F18Cb": "agree"
+      },
+      "method": "report",
+      "args": [
+        1,
+        2,
+        2,
+        "One red stone at 81 cm and one blue stone at 17 cm from the button, both in the house."
+      ],
+      "observations": [
+        "[[81], [17]]"
+      ]
+    },
+    "close": {
+      "hash": "0x37f09a236a4fc0a036be15dfc2b633b8d712bd95af09bfae5cfdc3dedd293c1b",
+      "state": "FINALIZED",
+      "execution": "SUCCESS",
+      "from": "0x0c6A51bfC80D619edfFEF6d30428019d5D48F7a9",
+      "consensus": "MAJORITY_AGREE",
+      "votes": {
+        "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "agree",
+        "0x4eeaD269a60bB89c98a23c1BCd0bd101CafD90E0": "idle",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "idle",
+        "0x5744305308D62592B7De585e1999c4Ea51E03C29": "agree",
+        "0x6DC61b906F74F44612c5545b0b79486133B3556d": "agree"
+      },
+      "method": "report",
+      "args": [
+        1,
+        2,
+        2,
+        "One red stone at 81 cm and one blue stone at 17 cm from the button, both in the house."
+      ],
+      "observations": [
+        "[[81], [17]]"
+      ]
+    },
+    "closed": {
+      "hash": "0x3c7a14763e18f5c3443a4d4fac959db405d3828196ea97b100f62bf2103ca249",
+      "state": "FINALIZED",
+      "execution": "ERROR",
+      "from": "0x0c6A51bfC80D619edfFEF6d30428019d5D48F7a9",
+      "consensus": "MAJORITY_AGREE",
+      "votes": {
+        "0x23A15A452F19D1B616276fedC5B8B51d69082959": "agree",
+        "0x534af64FFB6796Bc69aBf4C26c50788F1fFAfe56": "agree",
+        "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "idle",
+        "0xe358f855C96d8E7243836cf986eb037175B9467e": "idle",
+        "0xee46B9Dc4c860149B1d140840284e5374854e746": "agree"
+      },
+      "error": "Active team required",
+      "method": "report",
+      "args": [
+        1,
+        2,
+        2,
+        "One red stone at 81 cm and one blue stone at 17 cm from the button, both in the house."
+      ],
+      "observations": []
+    }
+  },
+  "reads": [
+    {
+      "method": "game",
+      "args": [
+        1
+      ],
+      "value": {
+        "teams": [
+          "0x09Ef0f719036aFb17fBD2aeD4365b81CD4C379A4",
+          "0x0c6A51bfC80D619edfFEF6d30428019d5D48F7a9"
+        ],
+        "ends": 2,
+        "hammer": "red",
+        "scores": [
+          2,
+          1
+        ],
+        "history": [
+          {
+            "reports": [
+              {
+                "note": "Inside the house, red stones are 21 cm and 44 cm from the button. Blue is 86 cm away.",
+                "stones": [
+                  [
+                    21,
+                    44
+                  ],
+                  [
+                    86
+                  ]
+                ]
+              },
+              {
+                "note": "Blue has one stone at 86 cm. Red has two, 44 cm and 21 cm. All are in the house.",
+                "stones": [
+                  [
+                    21,
+                    44
+                  ],
+                  [
+                    86
+                  ]
+                ]
+              }
+            ],
+            "points": [
+              2,
+              0
+            ],
+            "next_hammer": "blue"
+          },
+          {
+            "reports": [
+              {
+                "note": "One red stone at 81 cm and one blue stone at 17 cm from the button, both in the house.",
+                "stones": [
+                  [
+                    81
+                  ],
+                  [
+                    17
+                  ]
+                ]
+              },
+              {
+                "note": "One red stone at 81 cm and one blue stone at 17 cm from the button, both in the house.",
+                "stones": [
+                  [
+                    81
+                  ],
+                  [
+                    17
+                  ]
+                ]
+              }
+            ],
+            "points": [
+              0,
+              1
+            ],
+            "next_hammer": "red"
+          }
+        ],
+        "reports": [
+          null,
+          null
+        ],
+        "state": "RED_WINS",
+        "disputes": [
+          {
+            "end": 2,
+            "attempt": 1,
+            "reports": [
+              {
+                "note": "Inside the house, red stones are 21 cm and 44 cm from the button. Blue is 86 cm away.",
+                "stones": [
+                  [
+                    21,
+                    44
+                  ],
+                  [
+                    86
+                  ]
+                ]
+              },
+              {
+                "note": "One red stone at 81 cm and one blue stone at 17 cm from the button, both in the house.",
+                "stones": [
+                  [
+                    81
+                  ],
+                  [
+                    17
+                  ]
+                ]
+              }
+            ]
+          }
+        ],
+        "round": 1,
+        "reset": [
+          true,
+          true
+        ]
+      }
+    }
+  ],
+  "address": "0xD52c1bED494597c9C94FA02F0f6F6DC84Cb30CB3"
+}
